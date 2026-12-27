@@ -14,6 +14,8 @@ Three complete games — the card game **Racko**, **Hangman**, and the arcade cl
 
 An automatic plant-watering system that reads soil moisture and drives a **soldered water pump** when the soil gets too dry, with live status shown on an onboard display. Programmed in the Arduino IDE and wired on a breadboard with integrated moisture and sensor modules.
 
+**Code:** [Arduino-Projects- / soil-moisture-plant-monitor](https://github.com/ifro23/Arduino-Projects-/tree/main/soil-moisture-plant-monitor)
+
 |  |  |
 | :-: | :-: |
 | <img src="assets/plant-1.jpg" width="400" alt="Breadboard with OLED display, moisture sensor and water-pump module"/> | <img src="assets/plant-2.jpg" width="400" alt="Arduino and LCD screen with sensor wiring on a breadboard"/> |
@@ -23,6 +25,8 @@ An automatic plant-watering system that reads soil moisture and drives a **solde
 ## Geometry Dash Replica
 
 A playable recreation of **Geometry Dash** coded in Processing, paired with a **custom Arduino-based controller** (buttons and a potentiometer) that sends input to the game over serial. Combines real-time game rendering, collision detection, and hardware-to-software communication.
+
+**Code:** [Arduino-Projects- / geometry-dash](https://github.com/ifro23/Arduino-Projects-/tree/main/geometry-dash)
 
 |  |  |
 | :-: | :-: |
