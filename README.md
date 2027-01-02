@@ -1,10 +1,8 @@
-**Arduino & Code Projects** — electronics, embedded programming, and CAD.
+**Projects** 
 
 ---
 
-## Racko, Hangman & Breakout — Classic Games in Java
-
-Three complete games — the card game **Racko**, **Hangman**, and the arcade classic **Breakout** — written in Java using the BlueJ IDE. Covers game state, player input, computer-opponent strategy, and graphics.
+## Racko, Hangman & Breakout — Java
 
 **Code:** [ifro23/intro-java-games](https://github.com/ifro23/intro-java-games)
 
